@@ -1,3 +1,15 @@
 {
-  "scores": []
+  "scores": [
+    {
+      "name": "jinx",
+      "points": 3430,
+      "saved": 2,
+      "total": 3,
+      "turns": 64,
+      "level": "Easy",
+      "mode": "Manual",
+      "algo": "DFS",
+      "ts": 1798169765
+    }
+  ]
 }
