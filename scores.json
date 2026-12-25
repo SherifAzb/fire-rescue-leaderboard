@@ -21,6 +21,17 @@
       "mode": "Manual",
       "algo": "BFS",
       "ts": 1798174484
+    },
+    {
+      "name": "sama",
+      "points": 3380,
+      "saved": 2,
+      "total": 4,
+      "turns": 74,
+      "level": "Medium",
+      "mode": "Manual",
+      "algo": "BFS",
+      "ts": 1798208294
     }
   ]
 }
