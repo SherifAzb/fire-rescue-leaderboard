@@ -43,6 +43,17 @@
       "mode": "Agent",
       "algo": "BFS",
       "ts": 1798208425
+    },
+    {
+      "name": "sama",
+      "points": 3485,
+      "saved": 2,
+      "total": 4,
+      "turns": 53,
+      "level": "Medium",
+      "mode": "Manual",
+      "algo": "BFS",
+      "ts": 1798208534
     }
   ]
 }
