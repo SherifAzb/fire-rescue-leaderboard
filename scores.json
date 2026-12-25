@@ -10,17 +10,6 @@
       "mode": "Manual",
       "algo": "DFS",
       "ts": 1798169765
-    },
-    {
-      "name": "Endpoint Test",
-      "points": 1111,
-      "saved": 1,
-      "total": 4,
-      "turns": 50,
-      "level": "Medium",
-      "mode": "Manual",
-      "algo": "BFS",
-      "ts": 1798171394
     }
   ]
 }
