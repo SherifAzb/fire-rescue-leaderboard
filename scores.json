@@ -1,15 +1,3 @@
 {
-  "scores": [
-    {
-      "name": "Local test",
-      "points": 4460,
-      "saved": 3,
-      "total": 4,
-      "turns": 58,
-      "level": "Medium",
-      "mode": "Agent",
-      "algo": "BFS",
-      "ts": 1798168572
-    }
-  ]
+  "scores": []
 }
