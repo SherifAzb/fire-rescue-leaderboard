@@ -21,6 +21,17 @@
       "mode": "Agent",
       "algo": "BFS",
       "ts": 1798171444
+    },
+    {
+      "name": "Cors Test",
+      "points": 1,
+      "saved": 0,
+      "total": 4,
+      "turns": 300,
+      "level": "Easy",
+      "mode": "Manual",
+      "algo": "BFS",
+      "ts": 1798171591
     }
   ]
 }
