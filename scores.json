@@ -10,6 +10,17 @@
       "mode": "Manual",
       "algo": "DFS",
       "ts": 1798169765
+    },
+    {
+      "name": "jinx",
+      "points": 2655,
+      "saved": 1,
+      "total": 4,
+      "turns": 19,
+      "level": "Medium",
+      "mode": "Manual",
+      "algo": "BFS",
+      "ts": 1798174484
     }
   ]
 }
