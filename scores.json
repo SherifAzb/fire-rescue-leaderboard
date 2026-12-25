@@ -32,6 +32,17 @@
       "mode": "Manual",
       "algo": "BFS",
       "ts": 1798208294
+    },
+    {
+      "name": "agent",
+      "points": 3440,
+      "saved": 2,
+      "total": 4,
+      "turns": 62,
+      "level": "Medium",
+      "mode": "Agent",
+      "algo": "BFS",
+      "ts": 1798208425
     }
   ]
 }
