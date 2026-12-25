@@ -10,28 +10,6 @@
       "mode": "Manual",
       "algo": "DFS",
       "ts": 1798169765
-    },
-    {
-      "name": "Save Test",
-      "points": 4290,
-      "saved": 3,
-      "total": 3,
-      "turns": 92,
-      "level": "Easy",
-      "mode": "Agent",
-      "algo": "BFS",
-      "ts": 1798171444
-    },
-    {
-      "name": "Cors Test",
-      "points": 1,
-      "saved": 0,
-      "total": 4,
-      "turns": 300,
-      "level": "Easy",
-      "mode": "Manual",
-      "algo": "BFS",
-      "ts": 1798171591
     }
   ]
 }
